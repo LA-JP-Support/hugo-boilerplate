@@ -63,8 +63,8 @@ However, initial setup is time-consuming. Understanding multiple systems' specif
 
 - **[Data Warehouse](Data-Warehouse.md)** — The specialized database built by ETL, consolidating data from multiple operational systems
 - **[ELT](ELT-Extract-Load-Transform.md)** — The opposite of ETL; load data first, then transform in the target system. Growing in popularity with cloud adoption
-- **[Data Pipeline](Data-Pipeline.md)** — ETL is the most basic form of a data pipeline; the broader concept designs entire data flow
-- **[Data Quality](Data-Quality.md)** — The most critical consideration in ETL's transformation step, closely tied to governance
+- **<a href="../Data-Pipeline/">Data Pipeline</a>** — ETL is the most basic form of a data pipeline; the broader concept designs entire data flow
+- **<a href="../Data-Quality/">Data Quality</a>** — The most critical consideration in ETL's transformation step, closely tied to governance
 - **[Business Intelligence](Business-Intelligence--BI-.md)** — BI tools visualize and analyze data prepared by ETL; ETL is the foundation of data-driven management
 
 ## Frequently asked questions
