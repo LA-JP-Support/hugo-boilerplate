@@ -66,7 +66,7 @@ Challenges: **increased complexity** makes issue identification difficult. **Dat
 
 ## Related terms
 
-- **[ETL](ETL.md)** — Extract, transform, load process sequence
+- **[ETL](ETL-Extract-Transform-Load.md)** — Extract, transform, load process sequence
 - **[Data Warehouse](Data-Warehouse.md)** — Pipeline data delivery destination
 - **[Data Preprocessing](Data-Preprocessing.md)** — Pipeline transformation and cleaning
 - **[Data Governance](Data-Governance.md)** — Pipeline policy management

@@ -69,7 +69,7 @@ However, designing and building integrations requires time and cost. Understandi
 - **[API](APIs.md)** — Foundation technology for API integration
 - **[API Gateway](API-Gateway.md)** — Centralized infrastructure managing API integration
 - **[iPaaS (Integration Platform-as-a-Service)](iPaaS.md)** — Cloud platform simplifying API integration
-- **[ETL (Extract, Transform, Load)](ETL.md)** — Data processing technique used in API integration
+- **[ETL (Extract, Transform, Load)](ETL-Extract-Transform-Load.md)** — Data processing technique used in API integration
 - **[Microservices](Microservices.md)** — Architecture where API integration excels
 
 ## Frequently asked questions

@@ -77,7 +77,7 @@ Patient information, treatment procedures, and medical departments managed hiera
 - **[Fact Table](Fact-Table.md)** — The center of snowflake schema.
 - **[Dimension Table](Dimension-Table.md)** — Foundation of snowflake schema's hierarchical structure.
 - **[Data Warehouse](Data-Warehouse.md)** — Primary use case for snowflake schema.
-- **[ETL](ETL.md)** — Data loading process into snowflake schema.
+- **[ETL](ETL-Extract-Transform-Load.md)** — Data loading process into snowflake schema.
 
 ## Frequently asked questions
 

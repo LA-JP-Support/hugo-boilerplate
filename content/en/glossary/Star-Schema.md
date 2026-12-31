@@ -52,6 +52,6 @@ Star Schema's biggest benefits are **simplicity and speed**. Business users find
 
 - **[Data Warehouse](Data-Warehouse.md)** — The specialized analytical database where Star Schema is implemented
 - **[Dimensional Modeling](Dimensional-Modeling.md)** — The design theory behind Star Schema
-- **[ETL](ETL.md)** — The data loading process from source systems to Star Schema
+- **[ETL](ETL-Extract-Transform-Load.md)** — The data loading process from source systems to Star Schema
 - **[OLAP](OLAP.md)** — Interactive data analysis realized with Star Schema
 - **[BI](Business-Intelligence.md)** — Business analysis based on Star Schema
