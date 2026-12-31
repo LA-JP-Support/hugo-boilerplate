@@ -64,7 +64,7 @@ One consideration is **performance**. When waiting for multiple system responses
 ## Related terms
 
 - **[API](API.md)** — Application interface enabling inter-application communication; the primary means aggregators retrieve data
-- **[ETL (Extract, Transform, Load)](ETL.md)** — Data extraction (E), transformation (T), and destination transfer (L); aggregators include ETL functionality
+- **[ETL (Extract, Transform, Load)](ETL-Extract-Transform-Load.md)** — Data extraction (E), transformation (T), and destination transfer (L); aggregators include ETL functionality
 - **[Caching](Caching.md)** — Temporarily storing frequently accessed data to improve performance; important within aggregators
 - **[Microservices](Microservices.md)** — System architecture dividing into small independent services; aggregators integrate multiple microservices
 - **[Data Warehouse](Data-Warehouse.md)** — Large-scale database centrally storing aggregated data from multiple systems

@@ -42,7 +42,7 @@ Data warehouse operations proceed through four major steps.
 
 **Stage 2: Data Transformation** - The extracted diverse data is unified into a common format. This includes correcting date format differences, standardizing currency, and removing duplicates. [Data cleansing](Data-Cleansing.md) work is critical at this stage.
 
-**Stage 3: Data Loading** - The unified data is stored in large tables in the warehouse. This stage is called the "[ETL](ETL.md) process" (Extract-Transform-Load).
+**Stage 3: Data Loading** - The unified data is stored in large tables in the warehouse. This stage is called the "[ETL](ETL-Extract-Transform-Load.md) process" (Extract-Transform-Load).
 
 **Stage 4: Analysis and Reporting** - Using [business intelligence](Business-Intelligence.md) tools, queries can be freely executed against warehouse data. Analyses like "sales trends by branch over the past three years" complete in seconds.
 
@@ -65,7 +65,7 @@ On the other hand, building a warehouse requires significant time and investment
 
 ## Related terms
 
-- **[ETL](ETL.md)** — The process of extracting, transforming, and loading data
+- **[ETL](ETL-Extract-Transform-Load.md)** — The process of extracting, transforming, and loading data
 - **[Business Intelligence](Business-Intelligence.md)** — Methods and tools for analyzing and leveraging warehouse data
 - **[Data Mart](Data-Mart.md)** — A small-scale database extracted from the warehouse for specific departments
 - **[Data Cleansing](Data-Cleansing.md)** — Data quality improvement work essential for warehouse construction
