@@ -1,86 +1,82 @@
 ---
-title: Extract, Transform, Load
+title: ETL (Extract, Transform, Load)
 date: 2025-03-01
 lastmod: 2026-04-02
-description: A process for extracting information from data sources, formatting and processing it, and storing it in a target system.
 translationKey: etl-extract-transform-load
+description: A process for extracting data from multiple data sources, transforming and processing it, and integrating it into an analytics platform.
+keywords:
+  - ETL
+  - Data Integration
+  - Data Transformation
+  - Data Warehouse
 category: Data & Analytics
 type: glossary
 draft: false
 url: /en/glossary/etl-extract-transform-load/
-keywords:
-  - Data Processing
-  - Data Pipeline
-  - Business Intelligence
-  - Data Warehouse
 ---
 
 ## What is ETL (Extract, Transform, Load)?
 
-**ETL is a process that extracts data from multiple data sources, formats and processes it, and stores it in a target system.** Companies have data scattered across many places—customer databases, sales management systems, social media, log files—requiring consolidation. ETL is a core technology that transforms this fragmented data into unified formats suitable for analysis and decision-making.
+**ETL is a three-stage process that integrates multiple data sources into a single analytics platform.** Companies have data scattered across many places—sales systems, accounting systems, social media, access logs, and more. ETL "extracts scattered data, organizes it into the right format, and stores it in a single database," streamlining this fragmented information. It's commonly used with data warehouses and data lakes, specialized databases designed purely for analysis.
 
-> **In a nutshell:** It's like gathering data from multiple locations throughout a company, cleaning it up, and storing it in a warehouse for easy access.
+> **In a nutshell:** It's like a factory that collects data scattered throughout a company, cleans it up, and places it in storage ready for analysis.
 
 **Key points:**
 
-- **What it does:** Consolidates data from different sources and converts it to unified format
-- **Why it's needed:** Ensures data quality and accuracy for reliable analysis and business decisions
-- **Who uses it:** Data engineers, business analysts, data scientists
+- **What it does:** Collects data from multiple systems, standardizes the format, and feeds it into a data warehouse
+- **Why it's needed:** Without integrating scattered data, accurate business decisions are impossible
+- **Who uses it:** Data engineers, data analysts, and enterprise BI departments
 
 ## Why it matters
 
-Data-driven decision-making is a competitive advantage, but corporate data exists in various formats with inconsistent quality. Sales CRM holds customer data, accounting systems hold transaction records, marketing holds campaign results—all separate, preventing company-wide insights.
+Modern corporate data is "siloed." The sales department accumulates data in Salesforce, the finance department in its accounting system, and marketing in Google Analytics—each in isolation. Yet when executives ask "What's our company-wide customer profitability?", these systems can't easily be compared because they're all separate.
 
-With ETL, data flows automatically and provides unified vision. Adding new technologies or external services becomes straightforward. Without ETL, data teams manually gather and transform data, increasing work hours and human error. ETL pipelines automate this work, ensuring latest data is accurately processed daily. This dramatically improves [Data Discovery](Data-Discovery.md) efficiency and enables rapid business responses.
+With ETL, every night it automatically collects all this data, converts it to a unified format, and stores it in an analysis database (data warehouse). Only then can you truly analyze "sales revenue" alongside "financial profit." In the big data era, processing millions of rows daily is standard, making ETL automation essential for business decisions.
 
 ## How it works
 
-ETL consists of three major steps, each playing a critical role in delivering high-quality data overall.
+ETL operates through three clear steps: Extract, Transform, and Load.
 
-**Extract stage** pulls data from multiple sources—databases, cloud storage, APIs, websites, CSV files. Key is ensuring completeness and consistency. You need mechanisms that capture all data without gaps, plus technologies maintaining transactional consistency (like capturing a specific point-in-time snapshot).
+**Extract (Extraction stage)** pulls data from multiple data sources. From a sales database you extract "customer info" and "order data"; from accounting, you extract "invoice amounts" and "payment dates." The key is to extract only needed data efficiently without overloading source systems.
 
-**Transform stage** cleans and processes extracted data—standardizing formats, removing duplicates ([Data Cleaning](Data-Cleaning.md)), deleting unnecessary columns, joining tables, adding calculated columns. It also validates data quality. [Outlier Detection](Outlier-Detection.md) and data type validation occur here; invalid data is detected and reported as errors. This transformation is complex, requiring business logic definitions.
+**Transform (Transformation stage)** cleans and processes the extracted data. For example, the sales system might write customer names in katakana while accounting uses kanji. This phase standardizes such variations, fills gaps, eliminates duplicates, and applies calculations. It's also where data quality is validated—issues like "last year's sales were never recorded" are discovered and corrected.
 
-**Load stage** writes processed data to target systems—typically data warehouse, data lake, analytics database, or data marts (department-optimized databases). Performance and data consistency must be achieved simultaneously, using batch load (bulk storage) or incremental load (adding only differences).
+**Load (Loading stage)** transfers processed data into the data warehouse. It confirms consistency with existing data, overwrites old data with new data, or adds new records. Finally, statistics are updated so queries run fast.
+
+These three steps normally run on schedule at night, so analysts wake up with fresh data ready for analysis the next morning.
 
 ## Real-world use cases
 
-**Retail company sales analysis**
+**Automated daily sales report generation:** A retail chain extracts sales data nightly from 100 store POS systems, matches it against product catalogs, and aggregates by item and store into its business intelligence tool. The next morning, executives review the latest sales rankings on their dashboard.
 
-A major retailer extracts daily data from 100 stores' POS systems, online shops, and customer membership systems. Different formats require ETL to convert to unified format for data warehouse storage. Marketing can then analyze "regional and product sales trends," optimizing inventory placement and promotions.
+**Creating unified customer view:** Data from an e-commerce platform and CRM system is extracted, and purchase and support histories are merged into a "360-degree customer view." The marketing department can now analyze customers from multiple angles, improving campaign effectiveness.
 
-**Financial institution fraud detection**
-
-Banks extract transaction data in real-time from multiple branch systems, ATMs, online banking, and credit card companies. This [Data Integration](Data-Integration.md) monitors customer accounts consistently, rapidly detecting abnormal transaction patterns.
-
-**Hospital patient analysis**
-
-Hospitals aggregate data from multiple departments' medical record systems, test equipment, and pharmacy management. This unified patient treatment tracking enables doctors to reference information across departments and make better treatment decisions.
+**Accelerating financial reporting:** Multiple subsidiary systems have their financial data automatically extracted, standardized, and converted to IFRS (International Financial Reporting Standards) via ETL. What previously took 3 weeks now takes 1 week.
 
 ## Benefits and considerations
 
-ETL's greatest benefit is ensuring data quality and consistency. Automation reduces human error, delivering daily high-quality data on schedule. [Data Normalization](Data-Normalization.md) and [Correlation Analysis](Correlation-Analysis.md) preparation streamlines downstream analysis.
+ETL's greatest benefit is automation. Manually collecting data and processing it in Excel is error-prone and doesn't scale. ETL can accurately process tens of millions of rows every night.
 
-However, building and maintaining ETL requires substantial expertise and staffing. Each data source addition or change requires pipeline modification. Processing massive data demands performance tuning and scalability consideration. Further, if source data is poor quality (inconsistent definitions, many gaps), the principle "garbage in, garbage out" applies.
+However, initial setup is time-consuming. Understanding multiple systems' specifications, building connection routes, and testing transformation logic can take months. Also, when source systems change significantly, ETL logic must be updated—flexibility is limited. Modern ETL tools (Google Cloud Dataflow, AWS Glue, etc.) are easier to use, but they still require specialized expertise.
 
 ## Related terms
 
-- **[Data Discovery](Data-Discovery.md)** — Finding meaningful patterns and insights from ETL-prepared data. ETL is the foundation; discovery is the application stage
-- **[Data Cleaning](Data-Cleaning.md)** — Critical transformation stage work: deduplication, missing value imputation
-- **[Data Normalization](Data-Normalization.md)** — Standardizing differently-scaled data, performed in ETL's transformation stage
-- **[Data Integration](Data-Integration.md)** — Comprehensive approach handling multiple source data in unified view; ETL is one implementation method
-- **[Correlation Analysis](Correlation-Analysis.md)** — Analyzing relationships in ETL-prepared data; supports hypothesis development
+- **[Data Warehouse](Data-Warehouse.md)** — The specialized database built by ETL, consolidating data from multiple operational systems
+- **[ELT](ELT-Extract-Load-Transform.md)** — The opposite of ETL; load data first, then transform in the target system. Growing in popularity with cloud adoption
+- **[Data Pipeline](Data-Pipeline.md)** — ETL is the most basic form of a data pipeline; the broader concept designs entire data flow
+- **[Data Quality](Data-Quality.md)** — The most critical consideration in ETL's transformation step, closely tied to governance
+- **[Business Intelligence](Business-Intelligence--BI-.md)** — BI tools visualize and analyze data prepared by ETL; ETL is the foundation of data-driven management
 
 ## Frequently asked questions
 
-**Q: How does ETL differ from ELT (Extract, Load, Transform)?**
+**Q: What's the difference between ETL and ELT?**
 
-A: ELT loads data then transforms it. Cloud computing advances mean transform-after-load often works better. ETL transforms before loading—target stores processed data. ELT loads first, storing raw data in target, then transforms. Choose based on business requirements and technical environment.
+A: ETL "transforms then loads"; ELT "loads then transforms." ETL needs a dedicated transformation engine, but ELT uses the target system (cloud DW, etc.) to handle transformation, offering more flexibility. In big data, ELT is increasingly common.
 
-**Q: How often should ETL pipelines run?**
+**Q: Must ETL run daily?**
 
-A: Business requirements determine frequency. Real-time analysis requires seconds-to-minutes execution. Monthly reports need monthly batch execution. Typically, pipelines run before business hours daily for updated data.
+A: It depends on industry and use case. Daily is standard for retail POS analysis, but monthly might suffice for monthly accounting. Balance data freshness requirements against processing costs. Near-real-time processing is increasingly possible.
 
-**Q: How does ETL handle frequently changing data sources?**
+**Q: With multiple ETL tools (Python, AWS Glue, Talend, etc.), how do you choose?**
 
-A: Adopting metadata-driven ETL frameworks is effective. Logic stays constant; only configuration changes for new sources. Still, coordinating data source specification changes with business teams beforehand is essential.
+A: Consider in-house skills, scale requirements, and cost. Python and pandas offer flexibility but have scaling limits. Cloud companies often favor AWS Glue or Snowflake defaults. Large financial institutions frequently use specialist tools like Informatica or Tableau.
