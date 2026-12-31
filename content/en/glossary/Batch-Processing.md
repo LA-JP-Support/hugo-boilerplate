@@ -79,7 +79,7 @@ Recording day's bank transactions, reconciling after-hours detects discrepancies
 
 - **[Stream Processing](Stream-Processing.md)** — Real-time processing alternative to Batch Processing
 - **[Apache Spark](Apache-Spark.md)** — Framework for fast distributed batch processing
-- **[ETL](ETL.md)** — Typical Batch Processing use case, data extraction, transformation, loading
+- **[ETL](ETL-Extract-Transform-Load.md)** — Typical Batch Processing use case, data extraction, transformation, loading
 - **[Job Scheduling](Job-Scheduling.md)** — Critical technology for automatic batch job execution
 - **[Data Warehouse](Data-Warehouse.md)** — Primary Batch Processing target and result storage
 

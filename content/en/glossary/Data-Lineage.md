@@ -18,7 +18,7 @@ url: /en/glossary/data-lineage/
 
 ## What is Data Lineage?
 
-**Data Lineage is a system for tracking where data comes from, how it transforms, and where it goes.** Through [ETL](ETL.md) processes and data pipelines transforming data multiple times in modern times, verifying "is this report data truly trustworthy?" becomes important. Data lineage provides that answer.
+**Data Lineage is a system for tracking where data comes from, how it transforms, and where it goes.** Through [ETL](ETL-Extract-Transform-Load.md) processes and data pipelines transforming data multiple times in modern times, verifying "is this report data truly trustworthy?" becomes important. Data lineage provides that answer.
 
 > **In a nutshell:** A system recording data's "resume"—complete history from origin.
 
@@ -30,13 +30,13 @@ url: /en/glossary/data-lineage/
 
 ## Why It Matters
 
-When data passes through multiple systems, finding errors is difficult. When sales report numbers are incorrect, is the original database wrong, the [ETL](ETL.md) process wrong, or the analysis formula wrong? Data lineage visualizes the entire path, enabling quick problem identification.
+When data passes through multiple systems, finding errors is difficult. When sales report numbers are incorrect, is the original database wrong, the [ETL](ETL-Extract-Transform-Load.md) process wrong, or the analysis formula wrong? Data lineage visualizes the entire path, enabling quick problem identification.
 
 Also, regulations like [GDPR](GDPR.md) and [personal information protection laws](Data-Privacy.md) require recording how data is used. Data lineage automatically creates these records.
 
 ## How It Works
 
-Data lineage systems first scan systems to find data sources and extract schema information. Next, they read [ETL](ETL.md) logs and pipeline settings to understand "which tables reference which tables?" Graphing these connections visualizes data flow.
+Data lineage systems first scan systems to find data sources and extract schema information. Next, they read [ETL](ETL-Extract-Transform-Load.md) logs and pipeline settings to understand "which tables reference which tables?" Graphing these connections visualizes data flow.
 
 Implementation has two main types: "auto-discovery" where tools automatically discover connections, and "manual" where administrators define them manually. Auto-discovery is convenient but has limited accuracy—risks missing complex processing.
 
@@ -56,7 +56,7 @@ Considerations include setup and maintenance time. New [data pipelines](Data-Pip
 
 ## Related Terms
 
-- **[ETL](ETL.md)** — Extract, transform, load data—data lineage tracks this process
+- **[ETL](ETL-Extract-Transform-Load.md)** — Extract, transform, load data—data lineage tracks this process
 - **[Data Governance](Data-Governance.md)** — Overall data management—lineage is a fundamental governance element
 - **[Data Pipeline](Data-Pipeline.md)** — Data movement routes—lineage records pipeline execution
 - **[Metadata](Metadata.md)** — Information about data—lineage is stored as metadata
