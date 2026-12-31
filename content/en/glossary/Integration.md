@@ -78,7 +78,7 @@ Consolidate data from multiple systems and enable whole-organization optimizatio
 - **[iPaaS](iPaaS.md)** — Cloud-based integration platform
 - **[ESB](ESB.md)** — Enterprise-level integration solution
 - **[Webhook](Webhook.md)** — Event-based integration approach
-- **[ETL](ETL.md)** — Typical data integration process
+- **[ETL](ETL-Extract-Transform-Load.md)** — Typical data integration process
 
 ## Frequently asked questions
 

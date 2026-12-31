@@ -67,7 +67,7 @@ Implementation challenges include technical complexity. Connecting multiple syst
 ## Related terms
 
 - **[Data Warehouse](Data-Warehouse.md)** — Reverse ETL's data source
-- **[ETL](ETL.md)** — Traditional data movement process
+- **[ETL](ETL-Extract-Transform-Load.md)** — Traditional data movement process
 - **[CRM](CRM.md)** — Primary Reverse ETL destination
 - **[Marketing Automation](Marketing-Automation.md)** — Operational tool activated by Reverse ETL
 - **[Data Activation](Data-Activation.md)** — Business outcome Reverse ETL enables

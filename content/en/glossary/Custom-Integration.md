@@ -55,7 +55,7 @@ Custom integration's greatest advantage is **complete customization**. Organizat
 ## Related terms
 
 - **[API](API.md)** — Forms the communication foundation for custom integration, enabling data exchange between systems.
-- **[ETL](ETL.md)** — Extracts, transforms, and loads data, standardizing different data formats.
+- **[ETL](ETL-Extract-Transform-Load.md)** — Extracts, transforms, and loads data, standardizing different data formats.
 - **[Data Warehouse](Data-Warehouse.md)** — Integration results are stored here for analyzing data from multiple systems.
 - **[System Integration](System-Integration.md)** — General term for integration; custom integration is one form of this.
 - **[Middleware](Middleware.md)** — Software layer that mediates communication between different systems.

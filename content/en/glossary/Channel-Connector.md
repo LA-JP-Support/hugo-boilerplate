@@ -59,7 +59,7 @@ Linking reception, physician records, and billing systems to reduce duplicate da
 - **[Data-Synchronization](Data-Synchronization.md)** — The mechanism that maintains data consistency
 - **[Enterprise-Service-Bus](Enterprise-Service-Bus.md)** — An advanced solution for complex integration scenarios
 - **[iPaaS](iPaaS.md)** — Cloud-based integration platform
-- **[ETL](ETL.md)** — The fundamental extract-transform-load process
+- **[ETL](ETL-Extract-Transform-Load.md)** — The fundamental extract-transform-load process
 
 ## Frequently asked questions
 
